@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Bouaglou Assurance • Contact</title>
+<meta name="description" content="Bouaglou Assurance - Coordonnées et liens officiels (téléphone, email, WhatsApp, Facebook, Instagram)." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --brand:#0B5ED7;
+    --brand-2:#0850B8;
+    --bg:#f7fbff;
+    --card:#ffffff;
+    --text:#0b1b2b;
+    --muted:#5c6b7a;
+    --ring: rgba(11,94,215,.25);
+  }
+  * { box-sizing: border-box }
+  html,body { height:100%; }
+  body {
+    margin:0;
+    background: radial-gradient(1200px 600px at 80% -10%, rgba(11,94,215,.08), transparent),
+                radial-gradient(900px 500px at -10% 80%, rgba(8,80,184,.08), transparent),
+                var(--bg);
+    font-family: 'Inter', system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, sans-serif;
+    color: var(--text);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding: 24px;
+  }
+  .card {
+    width: 100%;
+    max-width: 720px;
+    background: var(--card);
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(15, 35, 55, .10);
+    overflow:hidden;
+    border: 1px solid #e8eef6;
+  }
+  .header {
+    padding: 28px 28px 18px;
+    display:flex;
+    align-items:center;
+    gap:14px;
+    border-bottom:1px solid #eef3fa;
+  }
+  .badge {
+    width:44px; height:44px; display:grid; place-items:center;
+    border-radius:10px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); color:white;
+    font-weight:800; letter-spacing:.5px;
+  }
+  h1 { font-size: 1.45rem; margin:0; }
+  .subtitle { color: var(--muted); font-size:.95rem; margin-top:4px; }
+  .grid {
+    display:grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap:14px;
+    padding: 18px 18px 24px;
+  }
+  @media (max-width: 640px) {
+    .grid { grid-template-columns: 1fr; }
+  }
+  .item {
+    display:flex; align-items:center; gap:12px;
+    padding:14px 16px; border:1px solid #e8eef6; border-radius:12px; background:#fff;
+    transition: box-shadow .2s ease, transform .02s ease;
+  }
+  .item:hover { box-shadow: 0 6px 18px rgba(11,94,215,.08); transform: translateY(-1px); }
+  .icon svg path { fill: var(--brand-2); }
+  .label { font-weight:600; }
+  .value { color: var(--muted); font-size:.95rem; }
+  a {
+    text-decoration:none; color: inherit;
+    outline: none;
+  }
+  a:focus-visible .item { box-shadow: 0 0 0 3px var(--ring); }
+  .footer {
+    padding: 14px 18px 22px; display:flex; align-items:center; justify-content:space-between; flex-wrap:wrap; gap:10px;
+    border-top:1px solid #eef3fa;
+  }
+  .socials a {
+    display:inline-flex; align-items:center; justify-content:center; width:40px; height:40px;
+    border:1px solid #e8eef6; border-radius:10px; background:#fff; margin-right:8px;
+  }
+  .socials a:hover { box-shadow: 0 6px 18px rgba(11,94,215,.08); transform: translateY(-1px); }
+  .visit a {
+    display:inline-flex; align-items:center; gap:10px; padding:10px 14px; border-radius:10px; background:linear-gradient(135deg, var(--brand), var(--brand-2)); color:#fff; font-weight:600;
+  }
+  .visit .icon svg path { fill:#fff; }
+</style>
+</head>
+<body>
+  <main class="card" role="main">
+    <div class="header">
+      <div class="badge" aria-hidden="true">BA</div>
+      <div>
+        <h1>Bouaglou Assurance</h1>
+        <div class="subtitle">Coordonnées officielles et liens</div>
+      </div>
+    </div>
+
+    <section class="grid" aria-label="Coordonnées">
+      <a href="tel:0662875717" class="item" aria-label="Appeler le mobile">
+        <div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M6.62 10.79a15.053 15.053 0 006.59 6.59l2.2-2.2a1 1 0 011.01-.24 11.36 11.36 0 003.56.57 1 1 0 011 1V20a1 1 0 01-1 1A17 17 0 013 4a1 1 0 011-1h3.5a1 1 0 011 1 11.36 11.36 0 00.57 3.56 1 1 0 01-.24 1.01l-2.2 2.22z"/></svg></div>
+        <div>
+          <div class="label">Mobile</div>
+          <div class="value">0662875717</div>
+        </div>
+      </a>
+      <a href="tel:0528285028" class="item" aria-label="Appeler le fixe">
+        <div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M4 4h16v2H4V4zm3 4h10l2 8H5l2-8zm-1 10h12v2H6v-2z"/></svg></div>
+        <div>
+          <div class="label">Fixe</div>
+          <div class="value">0528285028</div>
+        </div>
+      </a>
+      <a href="mailto:ag.bouaglou.recouv@rmaassurance.com" class="item" aria-label="Envoyer un email">
+        <div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20 4H4a2 2 0 00-2 2v12a2 2 0 002 2h16a2 2 0 002-2V6a2 2 0 00-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/></svg></div>
+        <div>
+          <div class="label">Email</div>
+          <div class="value">ag.bouaglou.recouv@rmaassurance.com</div>
+        </div>
+      </a>
+      <a href="https://wa.me/0662875717" class="item" aria-label="Ouvrir WhatsApp">
+        <div class="icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M20.52 3.48A11.9 11.9 0 0012.04 0 12 12 0 000 12a11.9 11.9 0 003.48 8.48A12 12 0 0012 24a12 12 0 008.49-3.51A11.9 11.9 0 0024 12a11.9 11.9 0 00-3.48-8.52zM12 22a10 10 0 01-5.16-1.4l-3.43.9.92-3.35A9.96 9.96 0 012 12 10 10 0 1112 22zm4.74-6.18c-.26-.13-1.53-.76-1.76-.84-.24-.09-.41-.13-.58.13-.17.26-.66.83-.81 1-.15.17-.3.19-.56.06-.26-.13-1.08-.4-2.05-1.28-.76-.67-1.28-1.5-1.43-1.75-.15-.26-.01-.4.12-.53.12-.12.26-.3.39-.45.13-.15.17-.26.26-.43.09-.17.04-.32-.02-.45-.06-.13-.58-1.39-.79-1.9-.21-.51-.42-.44-.58-.45h-.5c-.17 0-.45.06-.68.32-.24.26-.9.88-.9 2.14 0 1.26.92 2.48 1.05 2.65.13.17 1.81 2.76 4.38 3.87.61.26 1.08.41 1.45.52.61.19 1.17.17 1.61.1.49-.07 1.53-.62 1.75-1.22.22-.6.22-1.12.15-1.23-.06-.11-.24-.17-.5-.3z"/></svg></div>
+        <div>
+          <div class="label">WhatsApp</div>
+          <div class="value">0662875717</div>
+        </div>
+      </a>
+    </section>
+
+    <div class="footer">
+      <div class="socials" aria-label="Réseaux sociaux">
+        <a href="https://www.facebook.com/share/1A57CH4JMK/?mibextid=wwXIfr" title="Facebook" aria-label="Facebook"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M22 12a10 10 0 10-11.6 9.87v-6.98H7.9V12h2.5V9.8c0-2.47 1.47-3.83 3.72-3.83 1.08 0 2.22.19 2.22.19v2.44h-1.25c-1.23 0-1.61.77-1.61 1.56V12h2.74l-.44 2.89h-2.3v6.98A10 10 0 0022 12z"/></svg></a>
+        <a href="https://www.instagram.com/bouaglouassurance?igsh=MTdqbTkxMHJrcmJhcA==" title="Instagram" aria-label="Instagram"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M7 2h10a5 5 0 015 5v10a5 5 0 01-5 5H7a5 5 0 01-5-5V7a5 5 0 015-5zm0 2a3 3 0 00-3 3v10a3 3 0 003 3h10a3 3 0 003-3V7a3 3 0 00-3-3H7zm5 3a5 5 0 110 10 5 5 0 010-10zm6.5-.75a1.25 1.25 0 110 2.5 1.25 1.25 0 010-2.5z"/></svg></a>
+      </div>
+      <div class="visit">
+        <a href="https://unomni.github.io/BOUAGLOU/" title="Visiter le site">
+          <span class="icon"><svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path d="M12 2a10 10 0 100 20 10 10 0 000-20zm7.94 9h-3.09a14.5 14.5 0 00-1.05-5 8.02 8.02 0 014.14 5zM12 4c.9 0 2.5 2.32 3.15 6H8.85C9.5 6.32 11.1 4 12 4zM4.06 11a8.02 8.02 0 014.14-5 14.5 14.5 0 00-1.05 5H4.06zM8.85 13h6.3C14.5 16.68 12.9 19 12 19s-2.5-2.32-3.15-6zM6.1 13a16.3 16.3 0 01.43-2H3.06a8.02 8.02 0 000 2h3.04zm11.8 0a16.3 16.3 0 01.43-2h3.04a8.02 8.02 0 010 2h-3.04z"/></svg></span> Visiter le site
+        </a>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
